@@ -15,7 +15,7 @@ Explore projects, contributions and highlights from previous editions.
 
 | Edition | Archive |
 |---|---|
-| PROXY 2024 | [Explore PROXY 2024](./2024/). |
+| PROXY 2024 | [Explore Projects](https://github.com/proxygect/proxy-project-archive/blob/main/2024/README.md) |
 
 ## Our Project Archive
 
