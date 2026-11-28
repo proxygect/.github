@@ -15,9 +15,7 @@ Explore projects, contributions and highlights from previous editions.
 
 | Edition | Archive |
 |---|---|
-| PROXY 2024 | [Explore Projects](#) |
-| PROXY 2025 | Coming soon |
-| PROXY 2027 | Upcoming Edition |
+| PROXY 2024 | [Explore Projects](./2024/README.md) |
 
 ## Our Project Archive
 
