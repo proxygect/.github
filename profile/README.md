@@ -1,4 +1,3 @@
-# .github
 # PROXY 2024 – Project Archive
 
 This repository serves as an archive of projects developed and presented during **PROXY 2024**, organized by the Department of Computer Science and Engineering, Government Engineering College, Thrissur.
