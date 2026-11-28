@@ -1,35 +1,34 @@
-# PROXY 2024 – Project Archive
+# PROXY
 
-This repository serves as an archive of projects developed and presented during **PROXY 2024**, organized by the Department of Computer Science and Engineering, Government Engineering College, Thrissur.
+### Department of Computer Science and Engineering
+**Government Engineering College, Thrissur**
+
+PROXY is a technical event that brings together aspiring developers, innovators and technology enthusiasts through hands-on challenges, collaborative problem-solving and competitive experiences.
 
 ## About PROXY
 
-PROXY is a departmental technical event that brings together students to explore technology, collaborate, solve problems, and showcase their technical skills through various competitions and projects.
+An initiative of the Department of Computer Science and Engineering, PROXY provides a platform for students to explore technology, demonstrate their skills and transform ideas into practical implementations.
 
-## Project Collection
+## PROXY Through the Years
 
-This archive contains projects submitted and developed as part of PROXY 2024.
+Explore projects, contributions and highlights from previous editions.
 
-Each project may include:
-- Source code and implementation
-- Project documentation
-- Technologies and tools used
-- Screenshots and demonstrations
-- Team and contributor information
+| Edition | Archive |
+|---|---|
+| PROXY 2024 | [Explore Projects](#) |
+| PROXY 2025 | Coming soon |
+| PROXY 2027 | Upcoming Edition |
 
-## Explore the Projects
+## Our Project Archive
 
-Browse the repositories in this archive to explore the projects from PROXY 2024.
+A collection of projects developed and presented by participants across PROXY editions.
 
-## Institution
+## Connect With Us
 
-**Department of Computer Science and Engineering**  
-Government Engineering College, Thrissur, Kerala, India.
-
-## Connect with PROXY
-
-- Instagram: [PROXY Instagram](https://www.instagram.com/YOUR_USERNAME/)
+- Instagram: [PROXY](https://www.instagram.com/proxy.gec/)
+- LinkedIn: [PROXY](YOUR_LINKEDIN_URL)
+- Email: proxygect@gmail.com
 
 ---
 
-*PROXY – Departmental Technical Event, GEC Thrissur.*
+**PROXY | Department of Computer Science and Engineering | GEC Thrissur**
