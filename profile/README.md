@@ -25,7 +25,7 @@ A collection of projects developed and presented by participants across PROXY ed
 
 - Instagram: [PROXY](https://www.instagram.com/proxy.gec/)
 - LinkedIn: [PROXY](YOUR_LINKEDIN_URL)
-- Email: proxygect@gmail.com
+- Email: 
 
 ---
 
